@@ -1,20 +1,20 @@
 {
-  "name": "mozprocess",
-  "package": "mozprocess",
-  "version": "1.0.0",
-  "title": "مكتبة mozprocess — مكتبة mozprocess للغة APL للغة APL",
-  "description": "مكتبة mozprocess للغة APL. كلمات عربية للغة APL تلف حزمة mozprocess.",
-  "entry": "mozprocess_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mozprocess"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mozprocess"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mozprocess"
+ "name": "mozprocess",
+ "package": "mozprocess",
+ "version": "1.0.0",
+ "title": "مكتبة mozprocess للغة APL",
+ "description": "مكتبة mozprocess للغة APL. كلمات عربية للغة APL تلف حزمة mozprocess.",
+ "entry": "mozprocess_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mozprocess"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mozprocess"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mozprocess"
 }
